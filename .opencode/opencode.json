@@ -1,0 +1,12 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "providers": {
+        "openrouter": {
+            "body": {
+                "trace": {
+                    "repository": "driconfig"
+                }
+            }
+        }
+    }
+}
